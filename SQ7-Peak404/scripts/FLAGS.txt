@@ -1,0 +1,8 @@
+Flags masqués (event THM en cours) — voir README pour la méthode :
+1: THM{peak404_base_red_...}             (RED base permit)
+2: THM{peak404_base_blue_...}            (BLUE base — length-extension -> quartermaster -> PNG)
+3: THM{peak404_camp_red_...}             (Camp Red)
+4: THM{peak404_camp_blue_...}            (Camp Blue)
+5: THM{peak404_red_rope_engineer_...}    (High Camp Red / engineer-red)
+6: THM{peak404_blue_rope_engineer_...}   (High Camp Blue / engineer-blue)
+7: THM{peak404_twin_anchor_released_...} (Summit — beacon lit)
