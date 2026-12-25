@@ -1,0 +1,4 @@
+Flags masqués (event THM en cours) — voir README pour la méthode :
+1: THM{ch41n3d_...}        (étape 1 — portail web, enchaînement de primitives)
+2: THM{c0nt3nt_typ3_...}   (étape 2 — bypass WAF par Content-Type à l'upload)
+3: THM{d14g_m0dul3_...}    (étape 3 — module diag du bus CAN -> gateway)
