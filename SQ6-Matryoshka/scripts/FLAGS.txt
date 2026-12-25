@@ -1,0 +1,7 @@
+Flags masqués (event THM en cours) — voir README pour la méthode :
+1: THM{the_portal_..._first_wall}        (SSTI portail)
+2: THM{the_stream_compiles_...}          (FTP -> yaml.load)
+3: THM{a_shell_that_isnt_a_shell}        (évasion rbash via vi)
+4: THM{the_socket_..._skeleton_key}      (deploy runner RCE)
+5: THM{root_in_a_box_is_not_root_...}    (évasion docker.sock)
+6: THM{nothing_in_this_town_...}         (Redis isolée)
