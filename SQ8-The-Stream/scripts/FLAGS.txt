@@ -1,0 +1,6 @@
+Flags masqués pendant l'event (voir README pour la méthode) :
+1: THM{t4t2t_...}            (RELAY_ONBOARD_TOKEN, injection de prompt StreamBot)
+2: THM{...d3pl0y_h1st0ry...} (historique de déploiement Azure)
+3: THM{o845z_m4sk1ng...}     (log de build Azure DevOps, commentaire B.Yeti)
+4: THM{d2c4n_cr0ss_cl0ud...} (ransom note S3)
+5: THM{6sycu_...t0wn_fr33}   (ledger déchiffré, clé carvée du snapshot EBS)
